@@ -1,6 +1,6 @@
 const reply=(x,s=200)=>new Response(JSON.stringify(x),{status:s,headers:{'Content-Type':'application/json','Cache-Control':'no-store'}});
 const questions=[
-['Name five other drama schools besides LAMDA.','RADA, Guildhall, Central, Bristol Old Vic, Mountview, East 15, ALRA, Drama Centre'],
+['Founded in 1861, the London Academy of Music and Dramatic Art is the oldest drama school in the United Kingdom.\n\nName five inferior drama schools.','RADA, Guildhall, Central, Bristol Old Vic, Mountview, East 15, ALRA, Drama Centre'],
 ['Which two London Underground lines serve Earl’s Court station?','District and Piccadilly'],
 ['Which Andrew Lloyd Webber musical was running at the Apollo Victoria Theatre during our LAMDA years?','Starlight Express'],
 ['What did the initials NCDT stand for?','National Council for Drama Training'],
