@@ -11,7 +11,7 @@ const questions=[
 ['Where did we attend our Saturday morning scenic construction workshops?','The Cut, Waterloo'],
 ['Which legendary rock singer lived on Logan Place, the same street as the MacOwan Theatre?','Freddie Mercury'],
 ['What piece of stage equipment is supported by a French brace?','A scenery flat'],
-['Which Offenbach operetta did we see at the Royal Opera House?','Orpheus in the Underworld'],
+['Which Offenbach operetta did we see performed by English National Opera at the London Coliseum?','Orpheus in the Underworld'],
 ['What was the name of the pub where we sometimes held production meetings?','The Hansom Cab'],
 ['What does the German theatrical term Sitzprobe literally mean?','Sitting rehearsal'],
 ['What are the two types of counterweight flying systems used in theatres?','Single purchase and double purchase'],
